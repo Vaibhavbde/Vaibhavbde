@@ -7,9 +7,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=vaibhavbde&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vaibhavbadade)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
 ## 🏆 GitHub Trophies
