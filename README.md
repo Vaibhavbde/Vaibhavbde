@@ -2,21 +2,19 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello+There!+I'm+Vaibhav)](https://git.io/typing-svg)
 
 
-# 📊 GitHub Stats:
+
 ![](https://github-readme-stats.shion.dev/api?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=vaibhavbde&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vaibhavbde&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Thank+You+For+Visiting!)](https://git.io/typing-svg)
 
----
-[![](https://komarev.com/ghpvc/?username=vaibhavbde&icon=2&color=1)](https://visitcount.itsvg.in)
-## My GitHub Contributions
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vaibhavbde/Vaibhavbde/output/pacman-contribution-graph-dark.svg">
