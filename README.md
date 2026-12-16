@@ -1,13 +1,12 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello+There!+I'm+Vaibhav)](https://git.io/typing-svg)
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vaibhavb883@gmail.com) 
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=vaibhavbde&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vaibhavbde&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 
 
 ## 🏆 GitHub Trophies
